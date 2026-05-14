@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №12</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <section class="container">
+            <header class="hero">
+                <p class="label">DOM та асинхронність</p>
+                <h1>Лабораторна робота №12</h1>
+                <h2>Варіант №3</h2>
+                <p class="description">
+                    На сторінці реалізовано три завдання: додаток для нотаток із localStorage,
+                    слайдер зображень з автоматичним перемиканням та таймер Pomodoro.
+                </p>
+            </header>
+
+            <section class="task-card" id="notesTask">
+                <div class="task-header">
+                    <span class="task-number">Завдання 3</span>
+                    <h2>Додаток для нотаток</h2>
+                    <p>
+                        Створені нотатки додаються на сторінку у вигляді карток і зберігаються
+                        у localStorage.
+                    </p>
+                </div>
+
+                <form class="note-form" id="noteForm">
+                    <textarea id="noteInput" placeholder="Введіть текст нотатки"></textarea>
+                    <button type="submit">Додати нотатку</button>
+                </form>
+
+                <div class="notes-info">
+                    <span>Кількість нотаток:</span>
+                    <strong id="notesCount">0</strong>
+                </div>
+
+                <div class="notes-list" id="notesList"></div>
+            </section>
+
+            <section class="task-card" id="sliderTask">
+                <div class="task-header">
+                    <span class="task-number">Завдання 9</span>
+                    <h2>Слайдер зображень</h2>
+                    <p>
+                        Карусель має кнопки перемикання та автоматично змінює зображення кожні 3 секунди.
+                    </p>
+                </div>
+
+                <div class="slider">
+                    <div class="slides" id="slides">
+                        <div class="slide active">
+                            <img src="https://picsum.photos/id/1015/900/500" alt="Гірський пейзаж">
+                            <div class="slide-caption">Гірський пейзаж</div>
+                        </div>
+
+                        <div class="slide">
+                            <img src="https://picsum.photos/id/1016/900/500" alt="Ліс і природа">
+                            <div class="slide-caption">Ліс і природа</div>
+                        </div>
+
+                        <div class="slide">
+                            <img src="https://picsum.photos/id/1025/900/500" alt="Тварина">
+                            <div class="slide-caption">Фото тварини</div>
+                        </div>
+
+                        <div class="slide">
+                            <img src="https://picsum.photos/id/1039/900/500" alt="Місто">
+                            <div class="slide-caption">Міський пейзаж</div>
+                        </div>
+                    </div>
+
+                    <div class="slider-controls">
+                        <button type="button" id="prevSlide">Назад</button>
+                        <span id="slideCounter">1 / 4</span>
+                        <button type="button" id="nextSlide">Вперед</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="task-card" id="pomodoroTask">
+                <div class="task-header">
+                    <span class="task-number">Завдання 12</span>
+                    <h2>Таймер Pomodoro</h2>
+                    <p>
+                        Таймер зменшує час щосекунди та після завершення виводить повідомлення.
+                    </p>
+                </div>
+
+                <div class="pomodoro">
+                    <div class="timer-display" id="timerDisplay">25:00</div>
+
+                    <div class="timer-buttons">
+                        <button type="button" id="startTimer">Старт</button>
+                        <button type="button" id="pauseTimer">Пауза</button>
+                        <button type="button" id="resetTimer">Скидання</button>
+                    </div>
+
+                    <p class="timer-message" id="timerMessage">Натисніть «Старт», щоб почати роботу.</p>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
